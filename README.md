@@ -28,6 +28,8 @@ curriculum vitae, resume, activities of Glen D. Carl
 
 ## Build the docs
 
+Needs Python 3.13 or newer (the pinned Sphinx requires it).
+
 ```
 pip install -r docs/requirements.txt
 sphinx-build -W -b html docs/source docs/build/html
