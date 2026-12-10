@@ -5,3 +5,10 @@
 *.egg-info
 build
 dist
+
+# Third-party reference material (licensed, not redistributable) stays local
+resources/
+
+# Local environments and caches
+.venv/
+__pycache__/
