@@ -25,3 +25,17 @@ curriculum vitae, resume, activities of Glen D. Carl
 - Provide how to guides
 - Share lessons learned
 - Share tips for effectiveness on skill marketing
+
+## Build the docs
+
+```
+pip install -r docs/requirements.txt
+sphinx-build -W -b html docs/source docs/build/html
+```
+
+## Conventions
+
+- Issues use the shared `glencarl` [label scheme](https://github.com/glencarl/theology/blob/main/LABELS.md) (this repo takes the core labels only).
+- Changes land through pull requests.
+- Releases are tagged `X.Y.Z` with a GitHub Release, and `version` / `release` in `docs/source/conf.py` match the tag.
+- `resources/` holds local reference material and is never committed: this repository is public.
