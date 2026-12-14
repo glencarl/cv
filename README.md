@@ -35,6 +35,13 @@ curriculum vitae, resume, activities of Glen D. Carl
 | [GlenCarl-Resume-2027-Chronological.pdf](GlenCarl-Resume-2027-Chronological.pdf) | Full reverse-chronological resume for government contract proposals |
 | [archive/](archive/) | The 2025 resumes these were built from |
 
+Public download links, served from buonvia.com (also linked from the
+[VIA Glen page](https://www.buonvia.com/viaglen/)):
+
+- <https://www.buonvia.com/viaglen/resume/GlenCarl-Resume-2027.pdf>
+- <https://www.buonvia.com/viaglen/resume/GlenCarl-Resume-2027-1page.pdf>
+- <https://www.buonvia.com/viaglen/resume/GlenCarl-Resume-2027-Chronological.pdf>
+
 All three come from one source, `resume/resume.html` with `resume/resume.css`
 (fonts: Inter, SIL Open Font License, in `resume/fonts/`). Elements with a
 `v-full`, `v-1page` or `v-chrono` class appear only in those versions.
@@ -50,6 +57,12 @@ pip install pymupdf                # once, for the checks and previews
 scripts/build_resume.sh --check    # page counts, heading order, fonts, links
 scripts/build_resume.sh --preview  # also PNG previews in resume/preview/
 ```
+
+### Updating the resumes
+
+After rebuilding with `scripts/build_resume.sh` and merging here, refresh the
+buonvia.com copies with `scripts/sync_resumes.sh` in
+[glencarl/myportal](https://github.com/glencarl/myportal) (PR into `develop`).
 
 ## Build the docs
 
