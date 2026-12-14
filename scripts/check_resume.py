@@ -18,7 +18,7 @@ PDFS = {
                                         "Professional Service", "Links"]),
     "GlenCarl-Resume-2027-1page.pdf": (1, 1, ["Glen D. Carl", "Summary", "New Skills", "Experience",
                                               "Education and Certifications", "Links"]),
-    "GlenCarl-Resume-2027-Chronological.pdf": (99, 2, ["Glen D. Carl", "Profile", "Current Work",
+    "GlenCarl-Resume-2027-Chronological.pdf": (99, 2, ["Glen D. Carl", "Profile",
                                                        "Employment History", "Education and Certifications",
                                                        "Professional Service", "Links"]),
 }
