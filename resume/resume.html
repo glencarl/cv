@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en" data-variant="full">
+<head>
+<meta charset="utf-8">
+<title>Glen D. Carl, Resume 2027</title>
+<meta name="author" content="Glen D. Carl">
+<meta name="description" content="Applied AI and Cloud Delivery. Founder, 0cog Inc.">
+<script>
+  // One source, three PDFs: ?v=full (default), ?v=1page, ?v=chrono.
+  var m = /[?&]v=(full|1page|chrono)\b/.exec(location.search);
+  if (m) document.documentElement.dataset.variant = m[1];
+  if (m && m[1] === "1page") document.title = "Glen D. Carl, Resume 2027 (one page)";
+  if (m && m[1] === "chrono") document.title = "Glen D. Carl, Resume 2027 (chronological)";
+</script>
+<link rel="stylesheet" href="resume.css">
+</head>
+<body>
+<!--
+  Single source for three PDFs (build: scripts/build_resume.sh):
+    full    GlenCarl-Resume-2027.pdf                skills-first, 2 pages max
+    1page   GlenCarl-Resume-2027-1page.pdf          one-page summary
+    chrono  GlenCarl-Resume-2027-Chronological.pdf  reverse-chronological, for
+                                                    government contract proposals
+  An element with a v-* class shows only in those variants (for example
+  class="v-full v-chrono"); an element with no v-* class shows in all three.
+
+  Sources, and nothing else:
+  - New Skills: the facts and numbers approved by Glen on the live page
+    https://www.buonvia.com/viaglen/#new-skills (measured 2026-12-13).
+  - Experience, education, service: the old chronological resume
+    (archive/GlenCarlchronoResume202520209.pdf). Months, locations and
+    education years come from the LinkedIn export
+    (archive/GlenCarlcvlinkedin20250208.pdf).
+  Do not add claims or numbers that these sources do not state. Placeholders
+  for Glen are HTML comments marked TODO(Glen); they never render in a PDF.
+-->
+
+<header>
+  <h1>Glen D. Carl</h1>
+  <p class="title">Applied AI and Cloud Delivery · Founder, 0cog Inc.</p>
+  <!-- Phone number given by Glen for the resumes. -->
+  <p class="contact">
+    Capitola, California<span class="sep">|</span><a href="mailto:glen.carl@0cog.com">glen.carl@0cog.com</a><span class="sep">|</span><a href="tel:+18313256269">(831) 325-6269</a><span class="sep">|</span><a class="ln" href="https://www.buonvia.com/viaglen/#new-skills">buonvia.com/viaglen</a><span class="sep">|</span><a class="ln" href="https://0cog.com">0cog.com</a><span class="sep">|</span><a class="ln" href="https://github.com/glencarl">github.com/glencarl</a><span class="sep">|</span><a class="ln" href="https://www.linkedin.com/in/glencarl">linkedin.com/in/glencarl</a>
+  </p>
+</header>
+
+<section id="summary" class="v-full v-1page">
+  <h2>Summary</h2>
+  <p class="summary">Software systems engineer and PMP-certified project manager. I build and run
+  applied AI workflows and cloud delivery for live sites today, on a foundation of scientific
+  software for defense and meteorology, high performance computing and AWS GovCloud.
+  <!-- Highlight confirmed by Glen. Not tied to one employer; he did not say which role. -->
+  <strong>Managed</strong> the transition of 4 Navy projects (IAVM, EVIS, GODAE, ENSCAL) from research to
+  operations for NRL, SPAWAR and FNMOC.</p>
+</section>
+
+<section id="profile" class="v-chrono">
+  <h2>Profile</h2>
+  <!-- Years derived from the dates below: software roles since June 1990
+       (36 years to December 2026); project management roles since
+       December 2001 (CSC). Recount if the resume is revised later. -->
+  <p class="summary">Software systems engineer and Project Management Professional (PMP) with 36 years
+  of software engineering experience (1990 to present), including scientific software for the Naval
+  Research Laboratory, Navy high performance computing and web services, NASA air traffic control
+  research systems and aviation flight planning.
+  <!-- Highlight confirmed by Glen. SPAWAR and FNMOC are spelled out here, once. -->
+  <strong>Managed</strong> the transition of 4 Navy projects (IAVM, EVIS, GODAE, ENSCAL) from research to
+  operations for NRL, SPAWAR (Space and Naval Warfare Systems Command) and FNMOC (Fleet Numerical
+  Meteorology and Oceanography Center).</p>
+  <!-- TODO(Glen): government proposals usually ask for the items below. The
+       sources do not state them, so they are left out of the PDF until you
+       fill them in:
+         - Security clearance (level, status, granting agency, date)
+         - Citizenship
+         - Proposed labor category for the bid
+         - Availability / hours per week -->
+</section>
+
+<section id="new-skills" class="v-full v-1page">
+  <h2>New Skills: Applied AI and Cloud Delivery</h2>
+  <div class="job">
+    <h3><span>Owner, <span class="org">Glen Carl (sole proprietorship)</span></span><span class="when">2001 – present</span></h3>
+    <!-- Confirmed by Glen: the business name is Glen Carl (sole
+         proprietorship), started in 2001; buonvia.com is a domain it uses. It
+         owns www.buonvia.com and the Theology sites and is not 0cog work. -->
+    <p class="lead v-full">Site: <a class="ln" href="https://www.buonvia.com">buonvia.com</a></p>
+    <ul>
+    <li><strong>Built</strong> an applied AI workflow in which Claude Code agents open GitHub issues and
+      pull requests, run the checks and release my sites, with every merge approved by me<span class="v-full v-chrono">;
+      for example the Global Intelligence additions to www.buonvia.com (myportal PRs #88 and #89)</span>.</li>
+    <li><strong>Deployed</strong> <a class="ln" href="https://www.buonvia.com">www.buonvia.com</a> and the Theology sites
+      <a class="ln" href="https://www.showmeauthentic.com">showmeauthentic.com</a> and its
+      <a class="ln" href="https://lessons.showmeauthentic.com">lessons</a>,
+      <a class="ln" href="https://saints.showmeauthentic.com">saints</a> and
+      <a class="ln" href="https://prep.showmeauthentic.com">prep</a> sites on Cloudflare Workers,
+      with automated builds, a preview of every branch before it goes live and 115 tagged releases across
+      the five sites: about 90,000 requests served in the 30 days to 13 Dec 2026, with 0 server errors.</li>
+    <li><strong>Developed</strong> the <a class="ln" href="https://www.buonvia.com/">Global Intelligence</a> section of the
+      www.buonvia.com home page: live global alert, hazard, cyber and conflict sources in one place.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= Skills-first experience (full, 1page) ================= -->
+<section id="experience" class="v-full v-1page">
+  <h2>Experience</h2>
+
+  <div class="job">
+    <h3><span>Founder and Software Systems Engineer, <span class="org">0cog Inc.</span></span><span class="when">2009 – present</span></h3>
+    <!-- Confirmed by Glen: the NRL contract work is 0cog work and started in 2010. -->
+    <ul>
+    <li><strong>Founded</strong> 0cog Inc. and built <a class="ln" href="https://0cog.com">0cog.com</a>, the corporate site
+      I have rebuilt many times since 2009, integrated with <a class="ln" href="https://zerocog.us">zerocog.us</a>,
+      which routes inbound interest to the right service or product, and with the 0cog accounts API at
+      api.0cog.com that its apps sign in through.<span class="v-full"> Products: three web games (Tanker Defense,
+      Farm ATC and Sleigh ATC, in Vite and Canvas as installable PWAs on Cloudflare Workers), iPhone and iPad
+      apps in Swift with a Unity VR remake, and government-contracting apps in Python (a govcon hub and a
+      compliance calendar).</span></li>
+    </ul>
+    <p class="lead v-full">Federal contract services, product development and consulting. Contract work for the Naval Research Laboratory (NRL) since 2010:</p>
+    <p class="lead v-1page">Contract work for the Naval Research Laboratory (NRL) since 2010:</p>
+    <ul>
+      <li><strong>Developed</strong> a statistical data analysis and visualization tool for large meteorology and
+        oceanography data sets for NRL, from requirements through parallel programming, testing, documentation,
+        training and support, integrated with cylc automation and NCAR Model Evaluation Tools (MET).</li>
+      <li><strong>Transitioned</strong> a route optimization program to a rapid operational testing environment:
+        upgraded Python 2 to Python 3, added an OpenAPI/Swagger interface, designed regression tests and wrote the
+        install and usage documentation<span class="v-full">, working in Agile Scrum</span>.</li>
+      <!-- Confirmed by Glen: transitions by employer: IAVM at CSC; EVIS and GODAE at DeVine; ENSCAL at 0cog. -->
+      <li><strong>Managed</strong> the transition of ENSCAL from research to operations.</li>
+      <li class="v-full"><strong>Enhanced</strong> operational and legacy NRL systems on high performance computing (HPC):
+        data assimilation models, plotting and batch processing; researched TensorFlow machine learning for tropical
+        cyclone data and the Cube of Calibrated Clouds post-processing.</li>
+      <li class="v-full"><strong>Converted</strong> IEEE forecast fields to NetCDF and Xarray data sets, and packaged
+        scientific applications as Python packages with Sphinx technical documentation for operational transition.</li>
+    </ul>
+    <p class="lead">Product development and client work:</p>
+    <ul>
+      <li><strong>Deployed</strong> Python Flask web services on the cloud (AWS GovCloud, Heroku, Rumble Cloud)<span class="v-full">,
+        and wrote Rumble Cloud help documentation and consulted on building on it</span>.</li>
+      <li class="v-full"><strong>Published</strong> iOS augmented reality apps through the App Store, and built
+        eCommerce and client sites with Shopify, Volusion, Wild Apricot, Drupal and WordPress.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3><span>Co-founder and CTO, <span class="org">Showroom LLC, d.b.a. Identity Element</span></span><span class="when">2012 – 2016</span></h3>
+    <!-- Location confirmed by Glen. -->
+    <p class="lead v-full">Las Vegas, NV (remote from Capitola, CA)</p>
+    <p class="lead v-1page">Remote (Capitola, CA)</p>
+    <ul class="v-full">
+      <li><strong>Co-invented</strong> methods and technology to authenticate products and improve their valuation
+        and purchase, using mobile technology; negotiated a corporate partnership with 0cog and followed Lean Startup methods.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3><span>Program and Project Manager, Software Systems Engineer, <span class="org">DeVine Consulting, Inc.</span></span><span class="when">2007 – 2010</span></h3>
+    <!-- Confirmed by Glen: NRL was a client in this role. -->
+    <p class="lead">Client: Naval Research Laboratory (NRL)</p>
+    <ul>
+      <li><strong>Managed</strong> the contracting staff of the Navy High Performance Computing Center: system
+        administrators, Information Assurance Officer, security support, senior programmers and executive support.</li>
+      <!-- Confirmed by Glen: transitions by employer: IAVM at CSC; EVIS and GODAE at DeVine; ENSCAL at 0cog. -->
+      <li><strong>Managed</strong> the transition of EVIS and GODAE from research to operations<span class="v-full">, including
+        a visualization system from research laboratory to operational command, and led the design-to-deployment of
+        mobile devices for facility safety inspections</span>.</li>
+      <li class="v-full"><strong>Developed</strong> meteorology, oceanography and collaborative web sites for the Navy, including
+        SharePoint for a Navy regional medical command.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3><span>Project Manager, Software Systems Engineer, <span class="org">Computer Sciences Corporation (now DXC Technology)</span></span><span class="when">2001 – 2007</span></h3>
+    <!-- Confirmed by Glen: NRL was a client in this role. -->
+    <p class="lead">Client: Naval Research Laboratory (NRL)</p>
+    <ul>
+      <li><strong>Architected</strong> and managed web services for Navy information distribution and pioneered
+        Information Assurance policies for web services architectures<span class="v-full">, working with SPAWAR,
+        NETWARCOM, FNMOC, NRL and defense vendors</span>.</li>
+      <li class="v-full"><strong>Managed</strong> multiple contractors to build and security-accredit a web services
+        compliance system, and designed a web interface for flight planning operations.</li>
+      <!-- Confirmed by Glen: transitions by employer: IAVM at CSC; EVIS and GODAE at DeVine; ENSCAL at 0cog. -->
+      <li><strong>Managed</strong> the transition of IAVM from research to operations.</li>
+    </ul>
+  </div>
+
+  <div class="job earlier">
+    <h3><span>Earlier roles</span><span class="when">1986 – 2001</span></h3>
+    <ul>
+      <li>Staff Engineer, Product Marketing Engineer, Lutris Technologies, Inc. <span class="when">2000 – 2001</span><span class="v-full">: open source J2EE application server</span></li>
+      <li>Programmer Analyst, Boeing (Jeppesen) <span class="when">1996 – 2000</span><span class="v-full">: aviation flight planning software</span></li>
+      <li>Software Specialist, Northrop Grumman (Sterling Software, Federal Systems Group) <span class="when">1994 – 1996</span><span class="v-full">: air traffic control software</span></li>
+      <li>Programmer Analyst, Northrop Grumman (Applied Technology Associates) <span class="when">1990 – 1994</span><span class="v-full">: satellite command and control, and aircraft weapons simulator software</span></li>
+      <li>Aircraft Armament Specialist, Staff Sergeant, Air National Guard <span class="when">1986 – 1994</span><span class="v-full"> (active 1986 – 1992, inactive 1992 – 1994)</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= Chronological experience (chrono) ================= -->
+<!-- Months, locations, and bullets marked [LI] come from the LinkedIn export;
+     the rest from the chronological resume. TODO(Glen): confirm each. -->
+<section id="employment" class="v-chrono">
+  <h2>Employment History</h2>
+
+  <div class="job">
+    <h3><span>Founder and Software Systems Engineer, <span class="org">0cog Inc.</span></span><span class="when">Apr 2009 – present</span></h3>
+    <p class="lead">San Francisco Bay Area, California · federal contract services, product development and consulting</p>
+    <ul>
+      <li><strong>Founded</strong> 0cog Inc. and built <a class="ln" href="https://0cog.com">0cog.com</a>, rebuilt many times since 2009,
+        integrated with <a class="ln" href="https://zerocog.us">zerocog.us</a> and the 0cog accounts API at api.0cog.com.</li>
+    </ul>
+    <!-- Confirmed by Glen: NRL contract work under 0cog, 2010 - present. -->
+    <p class="lead">NRL contract work, 2010 – present:</p>
+    <ul>
+      <li><strong>Developed</strong> a statistical data analysis and visualization tool for large meteorology and
+        oceanography data sets for the Naval Research Laboratory (NRL): requirements, design, development, parallel
+        programming, testing, documentation, training and customer support; integrated with cylc automation and
+        Model Evaluation Tools (MET).</li>
+      <li><strong>Transitioned</strong> an NRL route optimization program to a rapid operational testing environment:
+        Python 2 to Python 3 upgrade, OpenAPI/Swagger interface, regression test designs, install and usage
+        documentation and customer support, in Agile Scrum.</li>
+      <!-- Confirmed by Glen: transitions by employer: IAVM at CSC; EVIS and GODAE at DeVine; ENSCAL at 0cog. -->
+      <li><strong>Managed</strong> the transition of ENSCAL from research to operations.</li>
+      <li><strong>Enhanced</strong> operational and legacy NRL software on high performance computing (HPC) for data
+        assimilation models, plotting and batch processing.</li>
+      <li><strong>Researched</strong> TensorFlow machine learning for tropical cyclone data on HPC, and supported the Cube
+        of Calibrated Clouds post-processing with machine learning enhancements.</li>
+      <li><strong>Converted</strong> IEEE forecast fields to NetCDF and Xarray data sets; packaged scientific applications
+        in Python with technical documentation for operational transition.</li>
+    </ul>
+    <p class="lead">Product development and client work:</p>
+    <ul>
+      <li><strong>Deployed</strong> Python Flask web services on the cloud (AWS GovCloud, Heroku, Rumble Cloud); wrote Rumble
+        Cloud help documentation and consulted on deploying to it.</li>
+      <li><strong>Published</strong> iOS augmented reality applications through the App Store; built eCommerce and client
+        sites with Volusion, Shopify, Wild Apricot, Drupal and WordPress; advised entrepreneurs, project managers and
+        software developers.</li>
+    </ul>
+    <p class="tools">Tools: Python (Anaconda, pip), Flask, Django, OpenAPI/Swagger, Jinja, Pandas, Xarray, Matplotlib,
+      TensorFlow, qsub, MPI, PostgreSQL, AWS GovCloud, Docker and Singularity containers, Sphinx, LaTeX, Jira,
+      Confluence, Bitbucket, GitHub.</p>
+  </div>
+
+  <div class="job">
+    <h3><span>Owner, <span class="org">Glen Carl (sole proprietorship)</span></span><span class="when">Aug 2001 – present</span></h3>
+    <!-- Confirmed by Glen: the business name is Glen Carl (sole
+         proprietorship), started in 2001; buonvia.com is a domain it uses. It
+         owns www.buonvia.com and the Theology sites and is not 0cog work. -->
+    <!-- Location from the buonvia.com footer (Capitola, CA). Start month
+         (Aug 2001) confirmed by Glen. -->
+    <p class="lead">Capitola, California · site: <a class="ln" href="https://www.buonvia.com">buonvia.com</a> · held concurrently with the other roles</p>
+    <ul>
+    <li><strong>Built</strong> an applied AI workflow in which Claude Code agents open GitHub issues and
+      pull requests, run the checks and release my sites, with every merge approved by me<span>;
+      for example the Global Intelligence additions to www.buonvia.com (myportal PRs #88 and #89)</span>.</li>
+    <li><strong>Deployed</strong> <a class="ln" href="https://www.buonvia.com">www.buonvia.com</a> and the Theology sites
+      <a class="ln" href="https://www.showmeauthentic.com">showmeauthentic.com</a> and its
+      <a class="ln" href="https://lessons.showmeauthentic.com">lessons</a>,
+      <a class="ln" href="https://saints.showmeauthentic.com">saints</a> and
+      <a class="ln" href="https://prep.showmeauthentic.com">prep</a> sites on Cloudflare Workers,
+      with automated builds, a preview of every branch before it goes live and 115 tagged releases across
+      the five sites: about 90,000 requests served in the 30 days to 13 Dec 2026, with 0 server errors.</li>
+    <li><strong>Developed</strong> the <a class="ln" href="https://www.buonvia.com/">Global Intelligence</a> section of the
+      www.buonvia.com home page: live global alert, hazard, cyber and conflict sources in one place.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3><span>Co-founder and CTO, <span class="org">Showroom LLC, d.b.a. Identity Element</span></span><span class="when">Mar 2012 – Mar 2016</span></h3>
+    <!-- Title and location confirmed by Glen. -->
+    <p class="lead">Las Vegas, NV (remote from Capitola, CA)</p>
+    <ul>
+      <li><strong>Co-founded</strong> Showroom LLC and negotiated a corporate partnership with 0cog.</li>
+      <li><strong>Co-invented</strong> methods and technology to improve the valuation and purchase of products, including
+        their authentication, following Lean Startup methods.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3><span>Program and Project Manager, Software Systems Engineer, <span class="org">DeVine Consulting, Inc.</span></span><span class="when">Jul 2007 – Mar 2010</span></h3>
+    <p class="lead">California</p>
+    <!-- Confirmed by Glen: NRL was a client in this role. -->
+    <p class="lead">Client: Naval Research Laboratory (NRL)</p>
+    <ul>
+      <li><strong>Managed</strong> the contracting staff of the Navy High Performance Computing Center: system administrators,
+        Information Assurance Officer, security support, senior programmers and executive administrative assistant.</li>
+      <li><strong>Managed</strong> proposals, requirements analysis, business development, staff, and corporate policies and procedures.</li>
+      <li><strong>Integrated</strong> and developed meteorology, oceanography and collaborative web sites for the Navy, including
+        Microsoft SharePoint development for a Navy regional medical command.</li>
+      <!-- Confirmed by Glen: transitions by employer: IAVM at CSC; EVIS and GODAE at DeVine; ENSCAL at 0cog. -->
+      <li><strong>Managed</strong> the transition of EVIS and GODAE from research to operations, including a visualization
+        system from research laboratory to operational command, and led the design-to-deployment of mobile devices
+        for facility safety inspections. <!-- [LI] for the visualization system and mobile devices --></li>
+      <li><strong>Managed</strong> development of smart handheld applications and demo prototypes for start-ups, and quality,
+        documentation and Agile project management for an open source video framework.</li>
+    </ul>
+    <p class="tools">Tools: Java, JBoss, C/C++, Python, SharePoint, PostgreSQL, Apache HTTPD.</p>
+  </div>
+
+  <div class="job">
+    <h3><span>Project Manager, Software Systems Engineer, <span class="org">Computer Sciences Corporation (now DXC Technology)</span></span><span class="when">Dec 2001 – Jul 2007</span></h3>
+    <p class="lead">Monterey, California</p>
+    <!-- Confirmed by Glen: NRL was a client in this role. -->
+    <p class="lead">Client: Naval Research Laboratory (NRL)</p>
+    <ul>
+      <li><strong>Developed</strong> open source software for meteorology, oceanography, aviation and information assurance compliance.</li>
+      <li><strong>Architected</strong>, developed and managed web services for Navy information distribution, and pioneered
+        Information Assurance policies for web services architectures. <!-- [LI] --></li>
+      <li><strong>Managed</strong> development and production teams, including multiple contractors to build and
+        security-accredit a web services compliance system. <!-- [LI] --></li>
+      <li><strong>Designed</strong> a web interface for flight planning operations. <!-- [LI] --></li>
+      <li><strong>Served</strong> as customer interface with SPAWAR, NETWARCOM, FNMOC, NRL and defense vendors.</li>
+      <!-- Confirmed by Glen: transitions by employer: IAVM at CSC; EVIS and GODAE at DeVine; ENSCAL at 0cog. -->
+      <li><strong>Managed</strong> the transition of IAVM from research to operations.</li>
+    </ul>
+    <p class="tools">Tools: Java, JBoss, C/C++, FORTRAN, Ada, PHP, Perl, CGI, Apache HTTPD, PostgreSQL.</p>
+  </div>
+
+  <div class="job">
+    <h3><span>Staff Engineer, Product Marketing Engineer, <span class="org">Lutris Technologies, Inc.</span></span><span class="when">Jan 2000 – Aug 2001</span></h3>
+    <p class="lead">Santa Cruz, California</p>
+    <ul>
+      <li><strong>Supported</strong> the open source J2EE platform with contract services and product marketing,
+        including demonstrations at conferences.</li>
+      <li><strong>Supported</strong> a portal for mobile devices for Room33 of Stockholm, Sweden. <!-- [LI] --></li>
+    </ul>
+    <p class="tools">Tools: Java, Enhydra, XMLC, J2ME, C/C++, Perl, CGI, UNIX, MySQL.</p>
+  </div>
+
+  <div class="job">
+    <h3><span>Programmer Analyst, <span class="org">Boeing (Jeppesen)</span></span><span class="when">Oct 1996 – Jan 2000</span></h3>
+    <p class="lead">Los Gatos, California</p>
+    <ul>
+      <li><strong>Developed</strong> software for an airline flight planning system, including a restricted-area 4-D boundary
+        library. <!-- [LI] --></li>
+      <li><strong>Built</strong> internal web search tools for flight planning documents, a web-based time tracking tool for
+        management, and the first prototype of a web interface for flight planners' command line entry. <!-- [LI] --></li>
+    </ul>
+    <p class="tools">Tools: C/C++, FORTRAN, relational databases, Perl, Tcl, UNIX, CGI, HTTPD.</p>
+  </div>
+
+  <div class="job">
+    <h3><span>Software Specialist, <span class="org">Northrop Grumman (Sterling Software, Federal Systems Group)</span></span><span class="when">Sep 1994 – Oct 1996</span></h3>
+    <!-- Title confirmed by Glen: Software Specialist. -->
+    <p class="lead">Mountain View, California</p>
+    <ul>
+      <li><strong>Developed</strong> software for NASA air traffic control research systems. <!-- [LI] --></li>
+      <li><strong>Enhanced</strong> the aircraft spacing algorithm with Golden Section optimization, and supported automated
+        testing of new flight planning software. <!-- [LI] --></li>
+    </ul>
+    <p class="tools">Tools: C/C++, X, UNIX, Perl, CGI, HTTPD.</p>
+  </div>
+
+  <div class="job">
+    <h3><span>Programmer Analyst, <span class="org">Northrop Grumman (Applied Technology Associates)</span></span><span class="when">Jun 1990 – Sep 1994</span></h3>
+    <p class="lead">Mountain View, California</p>
+    <ul>
+      <li><strong>Developed</strong> satellite command and control software, including tracking for orbit and attitude
+        estimation, and military flight weapons simulator software.</li>
+      <li><strong>Supported</strong> requirements, design, development, unit and integration testing, and documentation for a
+        very large software project. <!-- [LI] --></li>
+    </ul>
+    <p class="tools">Tools: FORTRAN, JOVIAL/JCL, Ada, X, Sybase.</p>
+  </div>
+
+  <div class="job">
+    <h3><span>Aircraft Armament Specialist, Staff Sergeant, <span class="org">Air National Guard</span></span><span class="when">Jul 1986 – Jul 1994</span></h3>
+    <!-- Confirmed by Glen: 1986 - 1994, active 1986 - 1992 (6 years),
+         inactive 1992 - 1994 (2 years). Months from the LinkedIn export. -->
+    <p class="lead">Duluth, Minnesota; Tucson, Arizona; Fresno, California · active 1986 – 1992, inactive 1992 – 1994</p>
+    <ul>
+      <li><strong>Managed</strong> small technical teams supporting the operation and maintenance of aircraft weapons systems.</li>
+      <li><strong>Served</strong> as ground crew for the armament systems of A-7, F-4 and F-16 aircraft. <!-- [LI] --></li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills" class="skills v-full">
+  <h2>Technical Skills</h2>
+  <p><b>AI and delivery:</b> Claude Code agents, GitHub issues, pull requests and checks, Cloudflare Workers, tagged releases, branch previews</p>
+  <p><b>Languages and frameworks:</b> Python, Flask, Django, Jinja, OpenAPI/Swagger, Swift, Vite and Canvas, PostgreSQL, Java, C/C++, FORTRAN</p>
+  <p><b>Science and data:</b> Pandas, Xarray, NetCDF, Matplotlib, TensorFlow, HPC (qsub, MPI), cylc, NCAR MET</p>
+  <p><b>Cloud and tools:</b> AWS GovCloud, Heroku, Rumble Cloud, Docker and Singularity containers, Sphinx, Git, Jira, Confluence</p>
+</section>
+
+<section id="education" class="facts">
+  <h2>Education and Certifications</h2>
+  <p><b>B.S., Aerospace Engineering</b>, University of Arizona<span class="v-chrono">, 1990</span><span class="v-1page"> · <b>AIAA Software Technical Committee</b>, web master (2024–25 workplan)</span></p>
+  <p class="v-full v-chrono"><b>C/UNIX Programming Certificate</b>, University of California, Santa Cruz (continuing education)</p>
+  <!-- Confirmed by Glen from his certificate: granted Jul 2005, valid through
+       Jul 2030. No certificate number on the resume (Glen's decision). -->
+  <p><b>Project Management Professional (PMP)</b>, Project Management Institute, <span class="v-full v-1page">2005 (active through 2030)</span><span class="v-chrono">granted Jul 2005, expires Jul 2030</span><span class="v-1page"> · <b>Private Pilot License</b>, earned at 18</span></p>
+  <p class="v-full v-chrono"><b>Private Pilot License</b>, earned at 18</p>
+  <p class="v-chrono"><b>Training:</b> US Navy training in Python, AWS GovCloud, management, information assurance, privacy data and
+    operational security; NASA Ames object oriented design, rapid prototyping and Total Quality Management;
+    FAA Air Traffic Control Systems seminar</p>
+</section>
+
+<section id="service" class="facts v-full v-chrono">
+  <h2>Professional Service and Awards</h2>
+  <p><b>AIAA Software Technical Committee</b>, web master, as named in its 2024–25 workplan<span class="v-full">; the committee's work includes leadership training and the Aerospace Software Engineering 2nd edition</span></p>
+  <p><b>AIAA San Francisco Section</b>, Chairman and board member; Region 6 Deputy Director of Career Enhancement</p>
+  <p><b>PMI Monterey Bay Chapter</b>, Chairman, VP Finance, VP Administration, VP Programs</p>
+  <!-- TODO(Glen): confirm the awards below (from the LinkedIn export and the
+       chronological resume) and, if you can, the year of each. -->
+  <p><b>Awards:</b> NASA Software of the Year Award (Center TRACON Automation System); CSC Web Services Award;
+    AIAA Special Service Citations; AIAA Outstanding Career Enhancement and Outstanding Public Policy national awards</p>
+</section>
+
+<section id="links" class="facts">
+  <h2>Links</h2>
+  <p>
+    <a class="ln" href="https://www.buonvia.com/viaglen/#new-skills">buonvia.com/viaglen</a><span class="sep">|</span><a class="ln" href="https://0cog.com">0cog.com</a><span class="sep">|</span><a class="ln" href="https://zerocog.us">zerocog.us</a><span class="sep">|</span><a class="ln" href="https://github.com/glencarl">github.com/glencarl</a><span class="sep">|</span><a class="ln" href="https://www.linkedin.com/in/glencarl">linkedin.com/in/glencarl</a><span class="sep">|</span><a class="ln" href="https://stackoverflow.com/users/1480918/zerocog">stackoverflow.com/users/1480918/zerocog</a>
+  </p>
+</section>
+
+</body>
+</html>
