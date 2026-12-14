@@ -26,6 +26,31 @@ curriculum vitae, resume, activities of Glen D. Carl
 - Share lessons learned
 - Share tips for effectiveness on skill marketing
 
+## Resumes
+
+| File | What it is |
+| --- | --- |
+| [GlenCarl-Resume-2027.pdf](GlenCarl-Resume-2027.pdf) | Skills-first resume, 2 pages: New Skills, then Experience |
+| [GlenCarl-Resume-2027-1page.pdf](GlenCarl-Resume-2027-1page.pdf) | One-page summary |
+| [GlenCarl-Resume-2027-Chronological.pdf](GlenCarl-Resume-2027-Chronological.pdf) | Full reverse-chronological resume for government contract proposals |
+| [archive/](archive/) | The 2025 resumes these were built from |
+
+All three come from one source, `resume/resume.html` with `resume/resume.css`
+(fonts: Inter, SIL Open Font License, in `resume/fonts/`). Elements with a
+`v-full`, `v-1page` or `v-chrono` class appear only in those versions.
+Placeholders for facts still to confirm are HTML comments marked `TODO(Glen)`
+and never reach a PDF.
+
+Build them with headless Google Chrome or Chromium (set `CHROME` if it is not
+found):
+
+```
+scripts/build_resume.sh            # write the three PDFs
+pip install pymupdf                # once, for the checks and previews
+scripts/build_resume.sh --check    # page counts, heading order, fonts, links
+scripts/build_resume.sh --preview  # also PNG previews in resume/preview/
+```
+
 ## Build the docs
 
 Needs Python 3.13 or newer (the pinned Sphinx requires it).
