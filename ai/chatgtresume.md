@@ -32,7 +32,7 @@ Senior Project Manager/System Integrator
 0cog Inc. (2009 - Present)
 Co-Founder, COO & Software Systems Engineer
 
-- Founded and grew global corporation focusing on iOS Augmented Reality Applications
+- Co-founded and grew global corporation focusing on iOS Augmented Reality Applications
 - Deployed Python Flask web services on cloud platforms
 - Led enterprise eCommerce solutions using Volusion and Shopify
 - Managed Rumble Cloud technical documentation and consulting services

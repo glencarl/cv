@@ -113,7 +113,7 @@ html[data-variant="1page"] section { margin-top: 5pt; }
 html[data-variant="1page"] header { margin-bottom: 8pt; }
 html[data-variant="1page"] .summary { font-size: 9.2pt; }
 html[data-variant="1page"] .job h3 { font-size: 9.4pt; }
-html[data-variant="1page"] li { margin-bottom: 1.9pt; }
+html[data-variant="1page"] li { margin-bottom: 1pt; }
 html[data-variant="1page"] .job { margin-bottom: 4.5pt; }
 @page tight { margin: 0.45in 0.62in 0.4in; }
 
