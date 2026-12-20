@@ -49,11 +49,13 @@ Placeholders for facts still to confirm are HTML comments marked `TODO(Glen)`
 and never reach a PDF.
 
 Build them with headless Google Chrome or Chromium (set `CHROME` if it is not
-found):
+found). After rendering, `scripts/fix_pdf_text.py` maps Inter's alternate
+glyphs (single-storey a, open and tabular digits) to real characters in the
+PDF text layer, so every PDF reader and ATS parser extracts the right text:
 
 ```
+pip install pymupdf fonttools brotli   # once, for the text fix, checks and previews
 scripts/build_resume.sh            # write the three PDFs
-pip install pymupdf                # once, for the checks and previews
 scripts/build_resume.sh --check    # page counts, heading order, fonts, links
 scripts/build_resume.sh --preview  # also PNG previews in resume/preview/
 ```

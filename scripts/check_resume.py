@@ -1,9 +1,11 @@
-"""Check the resume PDFs: page counts, fonts embedded, text order, links.
+"""Check the resume PDFs: page counts, fonts embedded, text order, links,
+and that no font's ToUnicode map points at Private Use Area characters.
 
 Usage: python3 scripts/check_resume.py [--preview DIR]
 Needs PyMuPDF (pip install pymupdf). With --preview, also writes a PNG of
 each page to DIR.
 """
+import re
 import sys
 from pathlib import Path
 
@@ -25,6 +27,28 @@ PDFS = {
 }
 # Text that must never reach a PDF.
 FORBIDDEN = ["TODO", "MothGames", "SciTech", "resources/"]
+
+
+def pua_in_tounicode(doc):
+    """Count ToUnicode entries that map to U+E000-U+F8FF. Readers that use
+    only these maps (pypdf, pdfminer, many ATS parsers) would show those
+    characters instead of the text; scripts/fix_pdf_text.py removes them."""
+    count, seen = 0, set()
+    for xref in range(1, doc.xref_length()):
+        kind, val = doc.xref_get_key(xref, "ToUnicode")
+        if kind == "xref" and val not in seen:
+            seen.add(val)
+            cmap = doc.xref_stream(int(val.split()[0])).decode("latin-1")
+            for line in cmap.splitlines():
+                codes = [int(h, 16) for h in re.findall(r"<([0-9A-Fa-f]+)>", line)]
+                if len(codes) == 2:    # bfchar: code, character
+                    dests = [codes[1]]
+                elif len(codes) == 3:  # bfrange: low, high, first character
+                    dests = range(codes[2], codes[2] + codes[1] - codes[0] + 1)
+                else:
+                    continue
+                count += sum(1 for d in dests if 0xE000 <= d <= 0xF8FF)
+    return count
 
 
 def main():
@@ -52,6 +76,9 @@ def main():
         unembedded = [f for p in doc for f in p.get_fonts() if f[1] == "n/a"]
         if unembedded:
             problems.append(f"fonts not embedded: {unembedded}")
+        pua = pua_in_tounicode(doc)
+        if pua:
+            problems.append(f"{pua} ToUnicode entries map to Private Use Area characters")
         links = sorted({l["uri"] for p in doc for l in p.get_links() if l.get("uri")})
         if not links:
             problems.append("no clickable links")
