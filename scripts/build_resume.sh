@@ -6,7 +6,9 @@
 #   scripts/build_resume.sh --preview  build, check, and write PNG previews
 #                                      to resume/preview/ (needs PyMuPDF)
 #
-# Needs Google Chrome or Chromium. Set CHROME to its path if it is not found.
+# Needs Google Chrome or Chromium (set CHROME to its path if it is not found),
+# and PyMuPDF and fontTools for the text fix after rendering:
+#   pip install pymupdf fonttools brotli
 set -euo pipefail
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
@@ -32,6 +34,11 @@ render() {  # variant output.pdf
 render full   GlenCarl-Resume-2027.pdf
 render 1page  GlenCarl-Resume-2027-1page.pdf
 render chrono GlenCarl-Resume-2027-Chronological.pdf
+
+# Map Inter's alternate glyphs to real characters in the text layer, so
+# pypdf, pdfminer and ATS parsers read them (see scripts/fix_pdf_text.py).
+python3 "$root/scripts/fix_pdf_text.py" "$root"/GlenCarl-Resume-2027.pdf \
+  "$root"/GlenCarl-Resume-2027-1page.pdf "$root"/GlenCarl-Resume-2027-Chronological.pdf
 
 case "${1:-}" in
   --check)   python3 "$root/scripts/check_resume.py" ;;
